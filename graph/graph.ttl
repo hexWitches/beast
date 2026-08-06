@@ -4,13 +4,13 @@
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
+@prefix viaf: <http://viaf.org/viaf/> .
 @prefix wd: <http://www.wikidata.org/entity/> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-
 @prefix vann: <http://purl.org/vocab/vann/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 beastiary: rdf:type owl:Ontology,
                 void:Dataset ;
@@ -150,7 +150,7 @@ beastiary:person_brueghel_jeune a schema:Person ;
     schema:birthDate "1564"^^xsd:gYear ;
     schema:deathDate "1638"^^xsd:gYear ;
     schema:nationality "Dutch"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/106974142>,
+    schema:sameAs viaf:106974142,
         wd:Q255828 .
 
 beastiary:person_isayama a schema:Person ;
@@ -159,7 +159,7 @@ beastiary:person_isayama a schema:Person ;
     foaf:givenName "Hajime"^^xsd:string ;
     schema:birthDate "1986"^^xsd:gYear ;
     schema:nationality "Japanese"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/171550535>,
+    schema:sameAs viaf:171550535,
         wd:Q3782468 .
 
 beastiary:ability_agility rdfs:label "Agility"@en ;
@@ -2041,7 +2041,7 @@ beastiary:person_adamson a schema:Person ;
     foaf:givenName "Andrew"^^xsd:string ;
     schema:birthDate "1966"^^xsd:gYear ;
     schema:nationality "New Zealander"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/23252298>,
+    schema:sameAs viaf:23252298,
         wd:Q432845 .
 
 beastiary:person_aldrovandi a schema:Person ;
@@ -2051,7 +2051,7 @@ beastiary:person_aldrovandi a schema:Person ;
     schema:birthDate "1522"^^xsd:gYear ;
     schema:deathDate "1605"^^xsd:gYear ;
     schema:nationality "Italian"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/100190422>,
+    schema:sameAs viaf:100190422,
         wd:Q321358 .
 
 beastiary:person_andersen a schema:Person ;
@@ -2061,7 +2061,7 @@ beastiary:person_andersen a schema:Person ;
     schema:birthDate "1805"^^xsd:gYear ;
     schema:deathDate "1875"^^xsd:gYear ;
     schema:nationality "Danish"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/4925902>,
+    schema:sameAs viaf:4925902,
         wd:Q5673 .
 
 beastiary:person_araki a schema:Person ;
@@ -2070,7 +2070,7 @@ beastiary:person_araki a schema:Person ;
     foaf:givenName "Tetsurō"^^xsd:string ;
     schema:birthDate "1976"^^xsd:gYear ;
     schema:nationality "Japanese"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/172249995>,
+    schema:sameAs viaf:172249995,
         wd:Q1101038 .
 
 beastiary:person_ariosto a schema:Person ;
@@ -2080,7 +2080,7 @@ beastiary:person_ariosto a schema:Person ;
     schema:birthDate "1474"^^xsd:gYear ;
     schema:deathDate "1533"^^xsd:gYear ;
     schema:nationality "Italian"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/71386455>,
+    schema:sameAs viaf:71386455,
         wd:Q48900 .
 
 beastiary:person_asbjørnsen a schema:Person ;
@@ -2090,7 +2090,7 @@ beastiary:person_asbjørnsen a schema:Person ;
     schema:birthDate "1812"^^xsd:gYear ;
     schema:deathDate "1885"^^xsd:gYear ;
     schema:nationality "Norwegian"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/116587918>,
+    schema:sameAs viaf:116587918,
         wd:Q355485 .
 
 beastiary:person_bierce a schema:Person ;
@@ -2100,7 +2100,7 @@ beastiary:person_bierce a schema:Person ;
     schema:birthDate "1842"^^xsd:gYear ;
     schema:deathDate "1914"^^xsd:gYear ;
     schema:nationality "American"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/232144783035948358100>,
+    schema:sameAs viaf:232144783035948358100,
         wd:Q191050 .
 
 beastiary:person_blake a schema:Person ;
@@ -2110,7 +2110,7 @@ beastiary:person_blake a schema:Person ;
     schema:birthDate "1757"^^xsd:gYear ;
     schema:deathDate "1827"^^xsd:gYear ;
     schema:nationality "English"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/54144439>,
+    schema:sameAs viaf:54144439,
         wd:Q41513 .
 
 beastiary:person_canova a schema:Person ;
@@ -2120,7 +2120,7 @@ beastiary:person_canova a schema:Person ;
     schema:birthDate "1757"^^xsd:gYear ;
     schema:deathDate "1822"^^xsd:gYear ;
     schema:nationality "Italian"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/36965536>,
+    schema:sameAs viaf:36965536,
         wd:Q5547 .
 
 beastiary:person_cantimpre a schema:Person ;
@@ -2130,7 +2130,7 @@ beastiary:person_cantimpre a schema:Person ;
     schema:birthDate "1200"^^xsd:gYear ;
     schema:deathDate "1272"^^xsd:gYear ;
     schema:nationality "Flemish"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/1878151778206818130004>,
+    schema:sameAs viaf:1878151778206818130004,
         wd:Q572799 .
 
 beastiary:person_caravaggio a schema:Person ;
@@ -2140,7 +2140,7 @@ beastiary:person_caravaggio a schema:Person ;
     schema:birthDate "1571"^^xsd:gYear ;
     schema:deathDate "1610"^^xsd:gYear ;
     schema:nationality "Italian"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/87679282>,
+    schema:sameAs viaf:87679282,
         wd:Q42207 .
 
 beastiary:person_chaucer a schema:Person ;
@@ -2150,7 +2150,7 @@ beastiary:person_chaucer a schema:Person ;
     schema:birthDate "1343"^^xsd:gYear ;
     schema:deathDate "1400"^^xsd:gYear ;
     schema:nationality "English"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/100185203>,
+    schema:sameAs viaf:100185203,
         wd:Q5683 .
 
 beastiary:person_chen a schema:Person ;
@@ -2160,7 +2160,7 @@ beastiary:person_chen a schema:Person ;
     schema:birthDate "1200"^^xsd:gYear ;
     schema:deathDate "1266"^^xsd:gYear ;
     schema:nationality "Chinese"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/96607916>,
+    schema:sameAs viaf:96607916,
         wd:Q2739948 .
 
 beastiary:person_chretien a schema:Person ;
@@ -2170,7 +2170,7 @@ beastiary:person_chretien a schema:Person ;
     schema:birthDate "1130"^^xsd:gYear ;
     schema:deathDate "1191"^^xsd:gYear ;
     schema:nationality "French"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/87681171>,
+    schema:sameAs viaf:87681171,
         wd:Q4302 .
 
 beastiary:person_claudio a schema:Person ;
@@ -2180,7 +2180,7 @@ beastiary:person_claudio a schema:Person ;
     schema:birthDate "370"^^xsd:gYear ;
     schema:deathDate "404"^^xsd:gYear ;
     schema:nationality "Ancient Rome"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/246763674>,
+    schema:sameAs viaf:246763674,
         wd:Q205947 .
 
 beastiary:person_clements a schema:Person ;
@@ -2189,7 +2189,7 @@ beastiary:person_clements a schema:Person ;
     foaf:givenName "Ron"^^xsd:string ;
     schema:birthDate "1953"^^xsd:gYear ;
     schema:nationality "American"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/69022925>,
+    schema:sameAs viaf:69022925,
         wd:Q930209 .
 
 beastiary:person_columbus a schema:Person ;
@@ -2198,7 +2198,7 @@ beastiary:person_columbus a schema:Person ;
     foaf:givenName "Chris"^^xsd:string ;
     schema:birthDate "1958"^^xsd:gYear ;
     schema:nationality "American"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/119396580>,
+    schema:sameAs viaf:119396580,
         wd:Q75079 .
 
 beastiary:person_ctesias a schema:Person ;
@@ -2207,7 +2207,7 @@ beastiary:person_ctesias a schema:Person ;
     schema:birthDate "-499"^^xsd:gYear ;
     schema:deathDate "-400"^^xsd:gYear ;
     schema:nationality "Greek"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/192092583>,
+    schema:sameAs viaf:192092583,
         wd:Q296325 .
 
 beastiary:person_ende a schema:Person ;
@@ -2217,7 +2217,7 @@ beastiary:person_ende a schema:Person ;
     schema:birthDate "1929"^^xsd:gYear ;
     schema:deathDate "1995"^^xsd:gYear ;
     schema:nationality "German"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/34456245>,
+    schema:sameAs viaf:34456245,
         wd:Q76498 .
 
 beastiary:person_erodoto a schema:Person ;
@@ -2226,7 +2226,7 @@ beastiary:person_erodoto a schema:Person ;
     schema:birthDate "-484"^^xsd:gYear ;
     schema:deathDate "-425"^^xsd:gYear ;
     schema:nationality "Greek"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/100225976>,
+    schema:sameAs viaf:100225976,
         wd:Q26825 .
 
 beastiary:person_flaubert a schema:Person ;
@@ -2236,7 +2236,7 @@ beastiary:person_flaubert a schema:Person ;
     schema:birthDate "1821"^^xsd:gYear ;
     schema:deathDate "1880"^^xsd:gYear ;
     schema:nationality "French"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/9846192>,
+    schema:sameAs viaf:9846192,
         wd:Q43444 .
 
 beastiary:person_g_martin a schema:Person ;
@@ -2245,7 +2245,7 @@ beastiary:person_g_martin a schema:Person ;
     foaf:givenName "George R. R."^^xsd:string ;
     schema:birthDate "1984"^^xsd:gYear ;
     schema:nationality "American"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/98636170>,
+    schema:sameAs viaf:98636170,
         wd:Q181677 .
 
 beastiary:person_gospodinov a schema:Person ;
@@ -2254,7 +2254,7 @@ beastiary:person_gospodinov a schema:Person ;
     foaf:givenName "Georgi"^^xsd:string ;
     schema:birthDate "1968"^^xsd:gYear ;
     schema:nationality "Bulgarian"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/54360545>,
+    schema:sameAs viaf:54360545,
         wd:Q1509177 .
 
 beastiary:person_hayashi a schema:Person ;
@@ -2270,7 +2270,7 @@ beastiary:person_ibsen a schema:Person ;
     schema:birthDate "1828"^^xsd:gYear ;
     schema:deathDate "1906"^^xsd:gYear ;
     schema:nationality "Norwegian"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/71378383>,
+    schema:sameAs viaf:71378383,
         wd:Q36661 .
 
 beastiary:person_irie a schema:Person ;
@@ -2279,7 +2279,7 @@ beastiary:person_irie a schema:Person ;
     foaf:givenName "Yasuhiro"^^xsd:string ;
     schema:birthDate "1971"^^xsd:gYear ;
     schema:nationality "Japanese"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/226112296>,
+    schema:sameAs viaf:226112296,
         wd:Q8049983 .
 
 beastiary:person_isidore a schema:Person ;
@@ -2289,7 +2289,7 @@ beastiary:person_isidore a schema:Person ;
     schema:birthDate "560"^^xsd:gYear ;
     schema:deathDate "636"^^xsd:gYear ;
     schema:nationality "Spanish"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/803890>,
+    schema:sameAs viaf:803890,
         wd:Q166876 .
 
 beastiary:person_jackson a schema:Person ;
@@ -2299,7 +2299,7 @@ beastiary:person_jackson a schema:Person ;
     schema:birthDate "1906"^^xsd:gYear ;
     schema:deathDate "1988"^^xsd:gYear ;
     schema:nationality "American"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/76511055>,
+    schema:sameAs viaf:76511055,
         wd:Q1385379 .
 
 beastiary:person_koizuka a schema:Person ;
@@ -2317,7 +2317,7 @@ beastiary:person_lattanzio a schema:Person ;
     schema:birthDate "240"^^xsd:gYear ;
     schema:deathDate "320"^^xsd:gYear ;
     schema:nationality "Ancient Rome"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/100198064>,
+    schema:sameAs viaf:100198064,
         wd:Q209102 .
 
 beastiary:person_lucano a schema:Person ;
@@ -2327,7 +2327,7 @@ beastiary:person_lucano a schema:Person ;
     schema:birthDate "39"^^xsd:gYear ;
     schema:deathDate "65"^^xsd:gYear ;
     schema:nationality "Ancient Rome"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/100902938>,
+    schema:sameAs viaf:100902938,
         wd:Q188646 .
 
 beastiary:person_machiavelli a schema:Person ;
@@ -2337,7 +2337,7 @@ beastiary:person_machiavelli a schema:Person ;
     schema:birthDate "1469"^^xsd:gYear ;
     schema:deathDate "1527"^^xsd:gYear ;
     schema:nationality "Italian"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/95151646>,
+    schema:sameAs viaf:95151646,
         wd:Q1399 .
 
 beastiary:person_maier a schema:Person ;
@@ -2347,7 +2347,7 @@ beastiary:person_maier a schema:Person ;
     schema:birthDate "1568"^^xsd:gYear ;
     schema:deathDate "1622"^^xsd:gYear ;
     schema:nationality "German"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/103210603>,
+    schema:sameAs viaf:103210603,
         wd:Q901303 .
 
 beastiary:person_miyazaki a schema:Person ;
@@ -2356,7 +2356,7 @@ beastiary:person_miyazaki a schema:Person ;
     foaf:givenName "Hayao"^^xsd:string ;
     schema:birthDate "1941"^^xsd:gYear ;
     schema:nationality "Japanese"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/85117053>,
+    schema:sameAs viaf:85117053,
         wd:Q55400 .
 
 beastiary:person_moe a schema:Person ;
@@ -2366,7 +2366,7 @@ beastiary:person_moe a schema:Person ;
     schema:birthDate "1813"^^xsd:gYear ;
     schema:deathDate "1882"^^xsd:gYear ;
     schema:nationality "Norwegian"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/36968998>,
+    schema:sameAs viaf:36968998,
         wd:Q470002 .
 
 beastiary:person_moore a schema:Person ;
@@ -2376,7 +2376,7 @@ beastiary:person_moore a schema:Person ;
     schema:birthDate "1779"^^xsd:gYear ;
     schema:deathDate "1863"^^xsd:gYear ;
     schema:nationality "American"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/9864972>,
+    schema:sameAs viaf:9864972,
         wd:Q2978887 .
 
 beastiary:person_musker a schema:Person ;
@@ -2385,7 +2385,7 @@ beastiary:person_musker a schema:Person ;
     foaf:givenName "John"^^xsd:string ;
     schema:birthDate "1953"^^xsd:gYear ;
     schema:nationality "American"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/14864511>,
+    schema:sameAs viaf:14864511,
         wd:Q735440 .
 
 beastiary:person_nietzsche a schema:Person ;
@@ -2395,7 +2395,7 @@ beastiary:person_nietzsche a schema:Person ;
     schema:birthDate "1844"^^xsd:gYear ;
     schema:deathDate "1900"^^xsd:gYear ;
     schema:nationality "German"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/89798474>,
+    schema:sameAs viaf:89798474,
         wd:Q9358 .
 
 beastiary:person_ovid a schema:Person ;
@@ -2405,7 +2405,7 @@ beastiary:person_ovid a schema:Person ;
     schema:birthDate "-43"^^xsd:gYear ;
     schema:deathDate "17"^^xsd:gYear ;
     schema:nationality "Ancient Rome"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/88342447>,
+    schema:sameAs viaf:88342447,
         wd:Q7198 .
 
 beastiary:person_ovredal a schema:Person ;
@@ -2414,7 +2414,7 @@ beastiary:person_ovredal a schema:Person ;
     foaf:givenName "André"^^xsd:string ;
     schema:birthDate "1973"^^xsd:gYear ;
     schema:nationality "Norwegian"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/288292099>,
+    schema:sameAs viaf:288292099,
         wd:Q2848912 .
 
 beastiary:person_paré a schema:Person ;
@@ -2424,7 +2424,7 @@ beastiary:person_paré a schema:Person ;
     schema:birthDate "1510"^^xsd:gYear ;
     schema:deathDate "1590"^^xsd:gYear ;
     schema:nationality "French"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/73958939>,
+    schema:sameAs viaf:73958939,
         wd:Q276480 .
 
 beastiary:person_percy_shelley a schema:Person ;
@@ -2434,7 +2434,7 @@ beastiary:person_percy_shelley a schema:Person ;
     schema:birthDate "1792"^^xsd:gYear ;
     schema:deathDate "1822"^^xsd:gYear ;
     schema:nationality "English"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/95159449>,
+    schema:sameAs viaf:95159449,
         wd:Q93343 .
 
 beastiary:person_perrault a schema:Person ;
@@ -2444,7 +2444,7 @@ beastiary:person_perrault a schema:Person ;
     schema:birthDate "1628"^^xsd:gYear ;
     schema:deathDate "1703"^^xsd:gYear ;
     schema:nationality "French"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/34461426>,
+    schema:sameAs viaf:34461426,
         wd:Q128460 .
 
 beastiary:person_picasso a schema:Person ;
@@ -2454,7 +2454,7 @@ beastiary:person_picasso a schema:Person ;
     schema:birthDate "1881"^^xsd:gYear ;
     schema:deathDate "1973"^^xsd:gYear ;
     schema:nationality "Spanish"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/15873>,
+    schema:sameAs viaf:15873,
         wd:Q5593 .
 
 beastiary:person_plato a schema:Person ;
@@ -2463,7 +2463,7 @@ beastiary:person_plato a schema:Person ;
     schema:birthDate "-427"^^xsd:gYear ;
     schema:deathDate "-347"^^xsd:gYear ;
     schema:nationality "Greek"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/108159964>,
+    schema:sameAs viaf:108159964,
         wd:Q859 .
 
 beastiary:person_plinio a schema:Person ;
@@ -2472,7 +2472,7 @@ beastiary:person_plinio a schema:Person ;
     schema:birthDate "23"^^xsd:gYear ;
     schema:deathDate "79"^^xsd:gYear ;
     schema:nationality "Italian"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/100219162>,
+    schema:sameAs viaf:100219162,
         wd:Q82778 .
 
 beastiary:person_polycles a schema:Person ;
@@ -2481,7 +2481,7 @@ beastiary:person_polycles a schema:Person ;
     schema:birthDate "-160"^^xsd:gYear ;
     schema:deathDate "-120"^^xsd:gYear ;
     schema:nationality "Greek"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/96494745>,
+    schema:sameAs viaf:96494745,
         wd:Q3286930 .
 
 beastiary:person_rembrandt a schema:Person ;
@@ -2491,7 +2491,7 @@ beastiary:person_rembrandt a schema:Person ;
     schema:birthDate "1606"^^xsd:gYear ;
     schema:deathDate "1669"^^xsd:gYear ;
     schema:nationality "Dutch"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/64013650>,
+    schema:sameAs viaf:64013650,
         wd:Q5598 .
 
 beastiary:person_richardson a schema:Person ;
@@ -2500,7 +2500,7 @@ beastiary:person_richardson a schema:Person ;
     foaf:givenName "Greg"^^xsd:string ;
     schema:birthDate "1973"^^xsd:gYear ;
     schema:nationality "American"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/29815562>,
+    schema:sameAs viaf:29815562,
         wd:Q97693011 .
 
 beastiary:person_romano a schema:Person ;
@@ -2510,7 +2510,7 @@ beastiary:person_romano a schema:Person ;
     schema:birthDate "1499"^^xsd:gYear ;
     schema:deathDate "1546"^^xsd:gYear ;
     schema:nationality "Italian"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/74007636>,
+    schema:sameAs viaf:74007636,
         wd:Q215305 .
 
 beastiary:person_shishido a schema:Person ;
@@ -2519,7 +2519,7 @@ beastiary:person_shishido a schema:Person ;
     foaf:givenName "Jun"^^xsd:string ;
     schema:birthDate "1976"^^xsd:gYear ;
     schema:nationality "Japanese"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/533144928078554341261>,
+    schema:sameAs viaf:533144928078554341261,
         wd:Q18817638 .
 
 beastiary:person_siren_painter a schema:Person ;
@@ -2528,7 +2528,7 @@ beastiary:person_siren_painter a schema:Person ;
     schema:birthDate "-500"^^xsd:gYear ;
     schema:deathDate "-480"^^xsd:gYear ;
     schema:nationality "Greek"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/95989493>,
+    schema:sameAs viaf:95989493,
         wd:Q7530113 .
 
 beastiary:person_sturluson a schema:Person ;
@@ -2538,7 +2538,7 @@ beastiary:person_sturluson a schema:Person ;
     schema:birthDate "1179"^^xsd:gYear ;
     schema:deathDate "1241"^^xsd:gYear ;
     schema:nationality "Icelandic"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/89085541>,
+    schema:sameAs viaf:89085541,
         wd:Q102323 .
 
 beastiary:person_swinburne a schema:Person ;
@@ -2548,7 +2548,7 @@ beastiary:person_swinburne a schema:Person ;
     schema:birthDate "1837"^^xsd:gYear ;
     schema:deathDate "1909"^^xsd:gYear ;
     schema:nationality "English"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/41846937>,
+    schema:sameAs viaf:41846937,
         wd:Q315511 .
 
 beastiary:person_tasso a schema:Person ;
@@ -2558,7 +2558,7 @@ beastiary:person_tasso a schema:Person ;
     schema:birthDate "1544"^^xsd:gYear ;
     schema:deathDate "1595"^^xsd:gYear ;
     schema:nationality "Italian"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/4936996>,
+    schema:sameAs viaf:4936996,
         wd:Q168962 .
 
 beastiary:person_thaon a schema:Person ;
@@ -2568,7 +2568,7 @@ beastiary:person_thaon a schema:Person ;
     schema:birthDate "1101"^^xsd:gYear ;
     schema:deathDate "1200"^^xsd:gYear ;
     schema:nationality "Anglo-Norman"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/51677712>,
+    schema:sameAs viaf:51677712,
         wd:Q326195 .
 
 beastiary:person_theophilus a schema:Person ;
@@ -2578,7 +2578,7 @@ beastiary:person_theophilus a schema:Person ;
     schema:birthDate "1101"^^xsd:gYear ;
     schema:deathDate "1200"^^xsd:gYear ;
     schema:nationality "Dtch"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/37718393>,
+    schema:sameAs viaf:37718393,
         wd:Q143854 .
 
 beastiary:person_topsell a schema:Person ;
@@ -2588,7 +2588,7 @@ beastiary:person_topsell a schema:Person ;
     schema:birthDate "1572"^^xsd:gYear ;
     schema:deathDate "1625"^^xsd:gYear ;
     schema:nationality "English"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/37823643>,
+    schema:sameAs viaf:37823643,
         wd:Q3048705 .
 
 beastiary:person_virgil a schema:Person ;
@@ -2598,7 +2598,7 @@ beastiary:person_virgil a schema:Person ;
     schema:birthDate "-70"^^xsd:gYear ;
     schema:deathDate "-19"^^xsd:gYear ;
     schema:nationality "Ancient Rome"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/8194433>,
+    schema:sameAs viaf:8194433,
         wd:Q1398 .
 
 beastiary:person_watts a schema:Person ;
@@ -2608,7 +2608,7 @@ beastiary:person_watts a schema:Person ;
     schema:birthDate "1817"^^xsd:gYear ;
     schema:deathDate "1904"^^xsd:gYear ;
     schema:nationality "English"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/10095477>,
+    schema:sameAs viaf:10095477,
         wd:Q183245 .
 
 beastiary:source_abduction_ganymede a beast:VisualArtwork ;
@@ -4097,7 +4097,7 @@ beastiary:person_dante a schema:Person ;
     schema:birthDate "1265"^^xsd:gYear ;
     schema:deathDate "1321"^^xsd:gYear ;
     schema:nationality "Italian"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/97105654>,
+    schema:sameAs viaf:97105654,
         wd:Q1067 .
 
 beastiary:person_doré a schema:Person ;
@@ -4107,7 +4107,7 @@ beastiary:person_doré a schema:Person ;
     schema:birthDate "1832"^^xsd:gYear ;
     schema:deathDate "1883"^^xsd:gYear ;
     schema:nationality "French"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/41839207>,
+    schema:sameAs viaf:41839207,
         wd:Q6682 .
 
 beastiary:person_esiodo a schema:Person ;
@@ -4116,7 +4116,7 @@ beastiary:person_esiodo a schema:Person ;
     schema:birthDate "-799"^^xsd:gYear ;
     schema:deathDate "-700"^^xsd:gYear ;
     schema:nationality "Greek"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/122220717>,
+    schema:sameAs viaf:122220717,
         wd:Q44233 .
 
 beastiary:person_ingres a schema:Person ;
@@ -4126,7 +4126,7 @@ beastiary:person_ingres a schema:Person ;
     schema:birthDate "1780"^^xsd:gYear ;
     schema:deathDate "1867"^^xsd:gYear ;
     schema:nationality "French"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/76327826>,
+    schema:sameAs viaf:76327826,
         wd:Q23380 .
 
 beastiary:person_moreau a schema:Person ;
@@ -4136,7 +4136,7 @@ beastiary:person_moreau a schema:Person ;
     schema:birthDate "1826"^^xsd:gYear ;
     schema:deathDate "1898"^^xsd:gYear ;
     schema:nationality "French"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/46844904>,
+    schema:sameAs viaf:46844904,
         wd:Q203828 .
 
 beastiary:person_omero a schema:Person ;
@@ -4145,7 +4145,7 @@ beastiary:person_omero a schema:Person ;
     schema:birthDate "-799"^^xsd:gYear ;
     schema:deathDate "-700"^^xsd:gYear ;
     schema:nationality "Greek"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/224924963>,
+    schema:sameAs viaf:224924963,
         wd:Q6691 .
 
 beastiary:person_p_apollodoro a schema:Person ;
@@ -4154,7 +4154,7 @@ beastiary:person_p_apollodoro a schema:Person ;
     schema:birthDate "-180"^^xsd:gYear ;
     schema:deathDate "-110"^^xsd:gYear ;
     schema:nationality "Greek"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/100219535>,
+    schema:sameAs viaf:100219535,
         wd:Q12506564 .
 
 beastiary:person_rubens a schema:Person ;
@@ -4164,7 +4164,7 @@ beastiary:person_rubens a schema:Person ;
     schema:birthDate "1577"^^xsd:gYear ;
     schema:deathDate "1640"^^xsd:gYear ;
     schema:nationality "Flemish"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/56647196>,
+    schema:sameAs viaf:56647196,
         wd:Q5599 .
 
 beastiary:person_shakespeare a schema:Person ;
@@ -4174,7 +4174,7 @@ beastiary:person_shakespeare a schema:Person ;
     schema:birthDate "1564"^^xsd:gYear ;
     schema:deathDate "1616"^^xsd:gYear ;
     schema:nationality "English"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/96994048>,
+    schema:sameAs viaf:96994048,
         wd:Q692 .
 
 beastiary:person_tolkien a schema:Person ;
@@ -4184,7 +4184,7 @@ beastiary:person_tolkien a schema:Person ;
     schema:birthDate "1892"^^xsd:gYear ;
     schema:deathDate "1973"^^xsd:gYear ;
     schema:nationality "English"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/95218067>,
+    schema:sameAs viaf:95218067,
         wd:Q892 .
 
 beastiary:source_aeneid a beast:LiteraryWork ;
@@ -5070,7 +5070,7 @@ beastiary:person_rowling a schema:Person ;
     foaf:givenName "J. K."^^xsd:string ;
     schema:birthDate "1965"^^xsd:gYear ;
     schema:nationality "English"^^xsd:string ;
-    schema:sameAs <http://viaf.org/viaf/http://viaf.org/viaf/116796842>,
+    schema:sameAs viaf:116796842,
         wd:Q34660 .
 
 beastiary:source_lotr a beast:LiteraryWork ;
@@ -5177,14 +5177,14 @@ beastiary:creature_mandrake a beast:CompositeCreature,
     beast:embodiesImaginarySymbol beast:NyctomorphicSymbol ;
     beast:hasAbility beastiary:ability_deadly_scream ;
     beast:hasAlternativeName "Mandragora"^^xsd:string ;
-    beast:hasBodyOf beast:Plant ;
+    beast:hasBodyOf beastiary:Plant ;
     beast:hasDiet beastiary:diet_autotrophic ;
     beast:hasEtymology beastiary:etymology_mandrake ;
     beast:hasHabitat beast:Terrestrial ;
     beast:hasHeadOf beastiary:creature_human ;
     beast:hasLowerBodyOf beastiary:creature_human ;
     beast:hasOriginContext beastiary:source_greek_mythology ;
-    beast:hasPartDerivedFrom beast:Plant ;
+    beast:hasPartDerivedFrom beastiary:Plant ;
     beast:isGovernedBy beast:DiurnalRegime .
 
 beastiary:creature_satyr a beast:Creature,
