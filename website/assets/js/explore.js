@@ -330,8 +330,8 @@ document.addEventListener("DOMContentLoaded", () => {
                                         sameAsRefs.forEach(ref => {
                                             const refId = getId(ref);
                                             if (refId) {
-                                                if (refId.startsWith("http://viaf.org") || refId.startsWith("https://viaf.org")) {
-                                                    interpViaf = refId;
+                                                if (refId.startsWith("viaf:")) {
+                                                    interpViaf = "http://viaf.org/viaf/" + refId.slice(5);
                                                 } else if (refId.startsWith("wd:")) {
                                                     interpWikidata = "https://www.wikidata.org/wiki/" + refId.slice(3);
                                                 }
