@@ -20,6 +20,8 @@
         "Sara Roggiani",
         "Alice Spadavecchia" ;
     dcterms:created "2026-05-01"^^xsd:date ;
+    owl:versionInfo "1.0" ;
+    owl:versionIRI <https://github.com/hexWitches/beast/blob/v1.0/ontology/ontology.ttl> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcterms:publisher <https://github.com/hexWitches> ;
     schema:codeRepository <https://github.com/hexWitches/beast> ;
