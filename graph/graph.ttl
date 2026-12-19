@@ -14,20 +14,20 @@
 
 beastiary: rdf:type owl:Ontology,
                 void:Dataset ;
-    dcterms:conformsTo <https://w3id.org/beast/ontology> ;
+    dcterms:conformsTo <https://hexWitches.github.io/beast/ontology/ontology.ttl> ;
     dcterms:created "2026-05-01"^^xsd:date ;
     dcterms:creator "Maria Juliana Gamboa Nivia",
         "Miriana Pinto",
         "Sara Roggiani",
         "Alice Spadavecchia" ;
     dcterms:description "A dataset describing creatures, their interpretations and biological composition, the sources in which the creatures are depicted. The BEASTiary knowledge graph is aligned with the BEAST ontology."@en ;
-    owl:imports <https://w3id.org/beast/ontology> ;
+    owl:imports <https://hexWitches.github.io/beast/ontology/ontology.ttl> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcterms:publisher <https://github.com/hexWitches> ;
     dcterms:title "The BEAST Graph"@en ;
     vann:preferredNamespacePrefix "beastiary" ;
-    void:dataDump <https://w3id.org/beast/graph/graph.ttl> ;
-    void:vocabulary <https://w3id.org/beast/ontology> .
+    void:dataDump <https://hexWitches.github.io/beast/graph/graph.ttl> ;
+    void:vocabulary <https://hexWitches.github.io/beast/ontology/ontology.ttl> .
 
 beastiary:genesis_anomaly_paré_1 a beast:Genesis ;
     beast:hasGenesisDescription "Paré includes the creature among his examples of monsters created by the imagination. According to his description, the hairy girl was born because her mother looked for too long at a painting."@en ;
